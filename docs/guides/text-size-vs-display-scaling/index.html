@@ -44,7 +44,15 @@
   <main id="main" class="guide-main">
     <article class="container guide-container guide-article">
       <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../..">Font Size Tweak</a></li><li><a href="../">Guides</a></li><li aria-current="page">Text size vs display scaling</li></ol></nav>
-      <header class="guide-heading guide-heading--visual"><div class="guide-heading__copy"><p class="eyebrow">Windows 11 · Readability</p><h1>Windows text size vs display scaling</h1><p class="lede">If you want text to be easier to read but do not want every window and control to grow, start with Windows’ Accessibility → Text size setting. Use Display → Scale when the whole interface is too small. Font Size Tweak offers a narrower adjustment for supported classic Windows font categories.</p></div><div class="guide-heading__visual guide-comparison" aria-hidden="true"><article><div class="guide-comparison__visual guide-comparison__visual--text">Aa</div><h3>Text</h3></article><article><div class="guide-comparison__visual guide-comparison__visual--scale"><i class="fa-regular fa-window-maximize"></i></div><h3>Whole interface</h3></article><article><div class="guide-comparison__visual guide-comparison__visual--target"><i class="fa-solid fa-sliders"></i></div><h3>Targeted metric</h3></article></div></header>
+      <header class="guide-heading guide-heading--visual"><div class="guide-heading__copy"><p class="eyebrow">Windows 11 · Readability</p><h1>Windows text size vs display scaling</h1><p class="lede">If you want text to be easier to read but do not want every window and control to grow, start with Windows’ Accessibility → Text size setting. Use Display → Scale when the whole interface is too small. Font Size Tweak offers a narrower adjustment for supported classic Windows font categories.</p></div>
+        <figure class="guide-heading__visual sizing-illustration">
+          <div class="sizing-illustration__pair" aria-hidden="true">
+            <div class="sizing-illustration__case"><span class="sizing-illustration__label">Text size</span><div class="sizing-illustration__window"><div class="sizing-illustration__bar">Example window</div><span class="sizing-illustration__text">Folder name</span><span class="sizing-illustration__control">Open</span></div></div>
+            <div class="sizing-illustration__case sizing-illustration__case--scale"><span class="sizing-illustration__label">Display Scale</span><div class="sizing-illustration__window"><div class="sizing-illustration__bar">Example window</div><span class="sizing-illustration__text">Folder name</span><span class="sizing-illustration__control">Open</span></div></div>
+          </div>
+          <figcaption>Illustration: Text size makes the label larger while the control stays small. Scale enlarges both.</figcaption>
+        </figure>
+      </header>
 
       <div class="guide-prose">
         <section aria-labelledby="text-size-title">
@@ -104,6 +112,7 @@
             <li><strong>“File and folder labels are too small, but everything else is comfortable.”</strong> Font Size Tweak’s Icons metric can adjust supported label text without resizing icon graphics. See the <a href="../file-explorer-text-size/">File Explorer text-size guide</a> for steps and limitations.</li>
             <li><strong>“Menus or title text need to be larger, but I like my current layout.”</strong> Font Size Tweak exposes separate supported metrics for menus and title bars. Some modern or app-specific elements may not use them.</li>
           </ul>
+          <p>If your text is hard to read but a higher Scale makes the workspace feel crowded, follow the <a href="../windows-11-text-too-small-scaling-too-big/">Windows 11 text-too-small troubleshooting path</a>.</p>
         </section>
 
         <section aria-labelledby="limits-title">

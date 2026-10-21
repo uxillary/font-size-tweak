@@ -11,7 +11,7 @@
 .guide-heading .lede { max-width: 68ch; color: var(--muted); font-size: clamp(1.08rem, 2vw, 1.25rem); }
 .guide-container > section + section { margin-top: 3rem; }
 .guide-container h2 { margin-bottom: .9rem; }
-.guide-prose { max-width: 720px; margin: 0 auto; line-height: 1.75; }
+.guide-prose { max-width: 720px; margin: 0; line-height: 1.75; }
 .guide-prose section + section, .guide-prose .related-guides { margin-top: clamp(3rem, 5vw, 4rem); }
 .guide-prose section > h2 { margin-bottom: 1.2rem; line-height: 1.2; }
 .guide-prose p, .guide-prose li { max-width: 68ch; }

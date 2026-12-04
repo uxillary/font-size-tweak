@@ -40,6 +40,11 @@
       copy: 'For a status bar in a compatible legacy interface, Font Size Tweak’s Status Bar metric may help. Many apps either have no status bar or draw it using a different system, so check the interface you care about.',
       links: [['../windows-font-size-changes-not-appearing/', 'Compatibility and refresh notes'], ['../font-size-tweak-vs-advanced-system-font-changer/', 'Compare font-size tools'], ['https://github.com/uxillary/font-size-tweak/releases/latest', 'Free download']]
     },
+    setups: {
+      title: 'Free for adjustment; Pro for saved workflows', target: 'Save and revisit a comfortable setup', setting: 'Optional Pro presets and History', location: 'Font Size Tweak Pro',
+      copy: 'Free already adjusts all five supported metrics and includes Original restore and session Undo. Consider Pro only if named local presets, an illustrative interface preview or persistent History would help you. Both editions have the same component limits. Pro is £7 GBP one-time for up to three devices, currently for UK customers; check the Pro site for availability.',
+      links: [['https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=decision_tool_setups_compare', 'Compare Free and Pro'], ['https://font-size-tweak-pro.pages.dev/guides/save-restore-font-setups/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=decision_tool_setups_presets', 'How Pro saves and reuses setups'], ['https://github.com/uxillary/font-size-tweak/releases/latest', 'Free download']]
+    },
     unsure: {
       title: 'Start with Windows Text size', target: 'Not sure yet', setting: 'Windows Text size', location: 'Settings → Accessibility',
       copy: 'Begin with the built-in Text size setting and see what changes. If the whole interface also feels too small, try Display scaling. If a particular classic text category remains uncomfortable, check whether it has a supported metric.',

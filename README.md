@@ -71,6 +71,20 @@ Windows mixes classic font metrics with newer and application-specific rendering
 
 Font Size Tweak supports Windows 10 and Windows 11 desktop releases. It intentionally uses the Windows-only `winreg` API and does not run on macOS or Linux.
 
+## Optional: Font Size Tweak Pro
+
+Free remains an independent, MIT-licensed utility. If you want to keep named setups and revisit changes, [explore the separate Pro edition](https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=github_readme_compare). Pro is £7 GBP one-time for up to three devices, currently for UK customers; check its website for purchase availability.
+
+| Capability | Free | Pro |
+| --- | --- | --- |
+| Five classic size controls | Quick or individual adjustment | The same five areas |
+| Preview | Sample text and current/proposed values | Illustrative Current/Selected interface preview |
+| Captured Original restore and session Undo | Included | Included |
+| Named local presets and persistent History | Not included | Save selected sizes; restore recorded states after restarting |
+| Distribution | Portable, open source, no activation | Commercial installer with licence activation |
+
+Both editions have the same Windows component limitations. Pro does not make unsupported interfaces respond, sync presets to the cloud or switch setups automatically between monitors. Continue using the [free download](https://github.com/uxillary/font-size-tweak/releases/latest) if its adjustment and recovery controls meet your needs.
+
 ## Run from source
 
 Python 3 with Tk support is required. On Windows:

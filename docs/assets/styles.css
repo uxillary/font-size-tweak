@@ -182,3 +182,17 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
   html { scroll-behavior: auto; }
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; transform: none !important; }
 }
+
+/* Optional Pro introduction: retain the Free palette and download priority. */
+.pro-panel { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); padding: clamp(1.25rem, 4vw, 3rem); border: 1px solid #506caa; border-radius: var(--radius); background: linear-gradient(125deg, var(--surface), #141e32); }
+.pro-panel p, .pro-workflows li { color: var(--muted); }
+.pro-panel strong { color: var(--text); }
+.pro-badge { display: inline-block; margin-right: .4rem; padding: .15rem .5rem; border: 1px solid #7da3ff; border-radius: 5px; color: #c8d9ff; }
+.pro-workflows { min-width: 0; border-left: 1px solid #506caa; padding-left: clamp(1rem, 3vw, 2rem); }
+.pro-workflows ol { padding-left: 1.3rem; }
+.pro-workflows li { padding-left: .3rem; margin-bottom: 1rem; }
+.pro-panel .actions { margin-bottom: 0; }
+@media (max-width: 850px) {
+  .pro-panel { grid-template-columns: 1fr; }
+  .pro-workflows { border-left: 0; border-top: 1px solid #506caa; padding: 1.5rem 0 0; }
+}

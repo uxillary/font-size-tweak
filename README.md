@@ -98,6 +98,12 @@ py main.py
 
 `ttkbootstrap` is the only third-party runtime dependency; registry access and the desktop UI otherwise use Python's standard library.
 
+## Windows readability help and tools
+
+Start with Windows' built-in Text size or Display Scale when they fit your needs. The [Windows sizing setting chooser](https://uxillary.github.io/font-size-tweak/guides/which-windows-sizing-setting/) explains the options; [font-size troubleshooting](https://uxillary.github.io/font-size-tweak/guides/windows-font-size-changes-not-appearing/) covers changes that do not appear.
+
+The [free interactive tools on the Pro website](https://font-size-tweak-pro.pages.dev/tools/) include a font-size illustration, monitor PPI calculator, display scaling calculator and readability troubleshooter. They work in the browser without purchasing Pro or changing Windows settings; their examples do not predict every application's rendering.
+
 ## Project links
 
 - [Latest release and download](https://github.com/uxillary/font-size-tweak/releases/latest)

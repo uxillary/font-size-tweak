@@ -1,8 +1,18 @@
-/* Locale navigation is outside the main nav, so mobile link-hiding rules do not hide it. */
-.site-header nav.language-bar { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: .3rem .8rem; padding-block: .25rem .5rem; font-size: .82rem; }
-.site-header nav.language-bar a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); text-decoration: underline; text-underline-offset: .2em; }
-.site-header nav.language-bar [aria-current="page"] { color: var(--accent); font-weight: 750; text-decoration: none; }
-.language-bar a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+/* Native language dropdown stays within the existing primary navigation. */
+.site-header .nav-wrap > nav { min-width: 0; flex-wrap: wrap; }
+.language-menu { position: relative; flex: 0 0 auto; font-size: .8125rem; }
+.language-menu > summary { display: flex; align-items: center; gap: .4rem; min-height: 44px; padding: .25rem .5rem; border: 1px solid var(--border); border-radius: .4rem; color: var(--text); cursor: pointer; list-style: none; font-size: inherit; }
+.language-menu > summary::-webkit-details-marker { display: none; }
+.language-menu img { width: 20px; height: 14px; flex: 0 0 20px; object-fit: cover; border-radius: 2px; }
+.language-chevron { font-size: 1rem; line-height: 1; }
+.language-options { position: absolute; z-index: 30; inset-inline-end: 0; top: calc(100% + .35rem); display: grid; width: max-content; min-width: min(11rem, calc(100vw - 2rem)); max-width: min(22rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; padding: .3rem; border: 1px solid var(--border); border-radius: .5rem; background: var(--surface); box-shadow: 0 12px 30px #0005; }
+.site-header .language-menu .language-options a { display: flex; align-items: center; justify-content: flex-start; gap: .6rem; min-height: 44px; padding: .35rem .6rem; border: 0; border-radius: .25rem; color: var(--text); font-size: .875rem; font-weight: 400; white-space: normal; overflow-wrap: anywhere; text-decoration: none; }
+.language-options a:hover, .language-options [aria-current="page"] { background: var(--surface-2); color: var(--accent); }
+.language-menu :is(summary,a):focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 959px) {
+  .language-options { position: fixed; inset-inline-end: 1rem; inset-inline-start: auto; top: auto; width: min(18rem, calc(100vw - 2rem)); min-width: 0; }
+}
+.language-menu--enhanced .language-options { position: absolute; inset-inline-end: 0; inset-inline-start: auto; top: calc(100% + .35rem); width: max-content; }
 .localised-page h1, .localised-page h2, .localised-page p, .localised-page li, .localised-page .button { overflow-wrap: anywhere; hyphens: auto; }
 .localised-page .button { white-space: normal; text-align: center; min-width: 0; height: auto; }
 .localised-page .guide-before-after__sample { flex-wrap: wrap; }
@@ -10,5 +20,8 @@
   .localised-page .nav-wrap { flex-wrap: wrap; padding-block: .65rem; }
   .localised-page .site-header .nav-wrap nav { width: 100%; flex-wrap: wrap; gap: .75rem; }
   .localised-page .site-header nav a.nav-guides { display: inline-flex; }
-  .site-header nav.language-bar { justify-content: flex-start; }
 }
+
+/* Longer French/Spanish navigation must also wrap at enlarged text sizes. */
+.localised-page:lang(fr) .nav-wrap, .localised-page:lang(es) .nav-wrap { flex-wrap: wrap; }
+.localised-page:lang(fr) .nav-wrap nav, .localised-page:lang(es) .nav-wrap nav { flex-wrap: wrap; }

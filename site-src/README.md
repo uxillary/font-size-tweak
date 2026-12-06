@@ -8,53 +8,56 @@ python scripts/build-localisation.py --check
 python scripts/build-localisation.py --check --serve --port 8766
 ```
 
-If `python` is an unconfigured shim, use an installed Python executable. Preview is
-loopback-only at <http://127.0.0.1:8766/font-size-tweak/de/> and
-<http://127.0.0.1:8766/font-size-tweak/de/guides/explorer-schriftgroesse/>. The server
-exposes only `docs/`, mounted at the production project prefix. Stop with Ctrl+C.
+If `python` is an unconfigured shim, use an installed Python executable. Preview
+is loopback-only at <http://127.0.0.1:8766/font-size-tweak/>. The server exposes
+only `docs/`, mounted at the production project prefix. Stop with Ctrl+C.
 
-Edit `locales/de.json` for shared UI/metadata and `content/de/*.html` for complete
-page bodies. The layout is shared; assets, CSS and download destinations are reused.
-The HTML fragments are trusted repository content, not translator-supplied scripts.
-The renderer escapes plain-text fields, checks dictionary key/placeholder parity
-and rejects missing template slots. Only the two manifest page IDs have German
-outputs. No automatic browser-language detection or redirect is used.
+`pages.json` maps exactly two equivalent page IDs: the landing/download page and
+the File Explorer font-size guide. Locales are `en`, `de`, `fr`, `es`, matching
+the implemented Pro catalogue in `codex/i18n05-multilingual-0.2.0` at `48ea0ff`
+(`src/i18n/locales.ts` and `resources.ts`). Main has no i18n catalogue. Polish,
+Brazilian Portuguese and Japanese were research candidates, not implemented app
+languages; this batch does not publish speculative translations for them.
 
-`pages.json` maps equivalent pages. All English discovery pages receive a small
-language bar; untranslated pages link explicitly to the German start page and are
-not hreflang equivalents. Original English content, metadata, analytics scripts
-and existing URLs remain hand-authored and unchanged outside marked SEO08 blocks.
-German pages introduce no analytics script or dynamic release renderer; their
-static links use the same official latest-release fallback as the English site.
-No English-string JavaScript is loaded on them.
+Edit `locales/<locale>.json` for shared UI/metadata and
+`content/<locale>/{home,explorer}.html` for complete page bodies. The shared
+layout reuses assets, CSS and official download destinations. Body fragments are
+trusted repository content. No framework, dependency or deployment step is added.
+English bodies remain hand-authored. Never edit generated translations directly.
 
-The renderer emits the two German pages, marked English language UI/alternate
-blocks, sitemap additions and `review/de.md` (the complete copy for independent
-review). Generated files are checked in for the existing GitHub Pages publishing
-model; no new deployment step or dependency is necessary. Never edit generated
-German HTML directly. `--check` performs no writes and fails if output is stale.
+The renderer checks dictionary keys, nonempty values, named placeholders, required
+template slots and English-source fingerprints. It emits six translated HTML
+pages, reciprocal alternates, English x-default, self-canonicals, sitemap additions
+and individual `review/{de,fr,es}.md` exports. `--check` performs no writes and fails
+on stale output. Generated files are checked in for the established GitHub Pages
+model. When English source content changes, review affected translations before
+updating `english_source_sha256`. Fingerprints use UTF-8/LF and exclude managed
+SEO08 blocks.
 
-Translation status is **AI-assisted, with independent AI linguistic/technical
-review and targeted back-translation completed**. The owner accepts this standard
-for ordinary website content and has approved this pilot's visuals and publication.
-Human native-speaker review is desirable, not a mandatory gate; it has not occurred
-and is not claimed. Commercial/legal approval requirements remain unchanged.
-The review export contains the exact copy, English source links, terminology
-references, fingerprints and the actual acceptance status. Generating output alone
-does not authorise publication of future work.
+All eight English discovery pages receive language navigation. Equivalent pages
+switch in context; other English guides explicitly offer each locale's start page
+and have no false translated equivalent. `{language}` in fallback strings is an
+autonym from the manifest. Links and download fallbacks work without JavaScript.
+No browser-language redirects, analytics changes or dynamic English release copy
+are introduced. English content and metadata are unchanged outside managed blocks.
+German body copy, templates, styles and established URLs remain intact; its
+navigation/alternate sets now include French and Spanish.
 
-When English source content changes, the recorded SHA-256 fingerprint check fails.
-Review/update the corresponding translation first, then update its
-`english_source_sha256` in the manifest and rebuild. Fingerprints use UTF-8 with LF
-line endings and exclude managed SEO08 blocks. Keep internal IDs and technical
-values untranslated. Terms such as Originalwerte, Voreinstellung and Verlauf match
-the existing Pro desktop glossary; Free's visible English control names remain
-English and are explained in German. Do not imply Free itself is localised.
+Use the Pro terminology files and reusable glossary, with natural inflection:
+French *préréglage*, *historique*, *tailles d’origine*; Spanish *preajuste*,
+*historial*, *tamaños originales*. Original means captured values before the first
+change, never assumed Windows defaults. Preserve the visible English Free control
+names and explain them locally. Free itself remains English. Microsoft source
+links and exact source fingerprints are included in each review export.
 
-For a future language, separately author and review its dictionary and complete
-body files, add its autonym/paths to the manifest, and verify equivalent-page
-links, self-canonicals, reciprocal alternates, fallback language links and layouts.
-Supply that language's social locale and breadcrumb values in its dictionary;
-this pilot creates no additional locale or placeholder route.
-Metadata and breadcrumb labels are dictionary values, so future reviewed languages
-reuse the same shell without duplicating it.
+The approved ordinary-content standard is context-aware AI translation, separate
+AI linguistic and technical review, targeted back-translation, terminology checks,
+automated validation, responsive layout and keyboard checks. Native-speaker review
+is desirable, not mandatory; no human verification is claimed. Actual review status
+and findings are recorded per locale in `pages.json` and its generated export.
+Commercial, legal, licensing and purchase approval requirements remain unchanged.
+
+German visuals and publication were owner-approved in SEO08B.1. French and Spanish
+require owner visual acceptance and **separate publication authorisation**. A build
+or review result does not authorise any commit, push or deployment. The existing
+Pro SEO08 report records batch acceptance and the full set of local preview links.

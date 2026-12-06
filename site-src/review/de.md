@@ -19,7 +19,7 @@ Read for natural formal Sie usage, technical accuracy, limitations, purchase eli
 | explorer_description | Learn how Windows text size and display scaling affect File Explorer, and how to adjust supported file and folder labels without resizing their icons. | Datei- und Ordnernamen besser lesen: Windows-Textgröße, Skalierung und den Regler Icons richtig einsetzen. Mit Anleitung und Grenzen der Anpassung. |
 | explorer_image_alt | Font Size Tweak icon | Programmsymbol von Font Size Tweak |
 | explorer_title | Make File Explorer Text Larger in Windows 11 \| Font Size Tweak | Explorer-Schrift vergrößern in Windows 11 \| Font Size Tweak |
-| fallback_help | This page is available in English. Open the German start page. | Diese Seite ist auf Englisch verfügbar. Zur deutschen Startseite wechseln. |
+| fallback_help | This page is available in English. Open the {language} start page. | Diese Seite ist auf Englisch verfügbar. Zur Startseite in {language} wechseln. |
 | footer | Free and open source under the MIT licence. | Kostenlos und quelloffen unter der MIT-Lizenz. |
 | home_description | File Explorer text too small? Font Size Tweak is a free Windows 10/11 utility that increases supported system font sizes without making the whole interface larger. | Vergrößern Sie unterstützte Windows-Schriften und Explorer-Beschriftungen, ohne die Anzeige zu skalieren. Kostenlos, portabel, für Windows 10 und 11. |
 | home_image_alt | Font Size Tweak icon | Programmsymbol von Font Size Tweak |
@@ -29,7 +29,7 @@ Read for natural formal Sie usage, technical accuracy, limitations, purchase eli
 | og_locale | en_US | de_DE |
 | skip | Skip to content | Zum Inhalt springen |
 | start | Home | Start |
-| start_fallback | Deutsch — start page | Deutsch — Startseite |
+| start_fallback | {language} — start page | {language} — Startseite |
 | top | Back to top ↑ | Nach oben ↑ |
 
 # Windows-Schriftgröße ändern – ohne Skalierung | Font Size Tweak Free

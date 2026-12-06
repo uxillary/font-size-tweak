@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40">
+  <defs><clipPath id="edge"><path d="M0 0h60v40H0z"/></clipPath><clipPath id="saltire"><path d="M30 20h30v20zM30 20v20H0zM30 20H0V0zM30 20V0h30z"/></clipPath></defs>
+  <g clip-path="url(#edge)">
+    <path fill="#012169" d="M0 0h60v40H0z"/>
+    <path stroke="#fff" stroke-width="8" d="m0 0 60 40M60 0 0 40"/>
+    <path stroke="#c8102e" stroke-width="5" clip-path="url(#saltire)" d="m0 0 60 40M60 0 0 40"/>
+    <path stroke="#fff" stroke-width="13" d="M30 0v40M0 20h60"/>
+    <path stroke="#c8102e" stroke-width="8" d="M30 0v40M0 20h60"/>
+  </g>
+</svg>

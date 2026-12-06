@@ -1,0 +1,19 @@
+{
+  "skip": "Ir al contenido",
+  "og_locale": "es_ES",
+  "explorer_breadcrumb": "Tamaño del texto del Explorador",
+  "navigation": "Navegación principal",
+  "language": "Idioma",
+  "start": "Inicio",
+  "explorer": "Guía del Explorador",
+  "footer": "Gratis y de código abierto con licencia MIT.",
+  "top": "Volver arriba ↑",
+  "start_fallback": "{language} — página de inicio",
+  "fallback_help": "Esta página está disponible en inglés. Abrir la página de inicio en {language}.",
+  "home_title": "Aumentar las fuentes de Windows sin cambiar la escala | Font Size Tweak Free",
+  "home_description": "Aumente las fuentes clásicas compatibles y las etiquetas del Explorador sin cambiar la escala. Gratis y portátil para Windows 10 y 11.",
+  "home_image_alt": "Icono de Font Size Tweak",
+  "explorer_title": "Aumentar el texto del Explorador en Windows 11 | Font Size Tweak",
+  "explorer_description": "Lea mejor los nombres de archivos y carpetas: tamaño del texto de Windows, escala de pantalla y control Icons, con instrucciones y límites.",
+  "explorer_image_alt": "Icono de Font Size Tweak"
+}

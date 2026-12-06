@@ -1,0 +1,19 @@
+{
+  "skip": "Aller au contenu",
+  "og_locale": "fr_FR",
+  "explorer_breadcrumb": "Taille du texte de l’Explorateur",
+  "navigation": "Navigation principale",
+  "language": "Langue",
+  "start": "Accueil",
+  "explorer": "Guide de l’Explorateur",
+  "footer": "Gratuit et open source sous licence MIT.",
+  "top": "Retour en haut ↑",
+  "start_fallback": "{language} — page d’accueil",
+  "fallback_help": "Cette page est disponible en anglais. Ouvrir la page d’accueil en {language}.",
+  "home_title": "Agrandir les polices Windows sans changer l’échelle | Font Size Tweak Free",
+  "home_description": "Agrandissez les polices classiques prises en charge et les libellés de l’Explorateur sans changer l’échelle. Gratuit et portable pour Windows 10 et 11.",
+  "home_image_alt": "Icône de Font Size Tweak",
+  "explorer_title": "Agrandir le texte de l’Explorateur sous Windows 11 | Font Size Tweak",
+  "explorer_description": "Rendez les noms de fichiers et de dossiers plus lisibles : taille du texte Windows, mise à l’échelle et réglage Icons, avec étapes et limites.",
+  "explorer_image_alt": "Icône de Font Size Tweak"
+}

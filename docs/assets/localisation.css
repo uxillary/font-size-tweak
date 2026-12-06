@@ -1,0 +1,14 @@
+/* Locale navigation is outside the main nav, so mobile link-hiding rules do not hide it. */
+.site-header nav.language-bar { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: .3rem .8rem; padding-block: .25rem .5rem; font-size: .82rem; }
+.site-header nav.language-bar a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); text-decoration: underline; text-underline-offset: .2em; }
+.site-header nav.language-bar [aria-current="page"] { color: var(--accent); font-weight: 750; text-decoration: none; }
+.language-bar a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.localised-page h1, .localised-page h2, .localised-page p, .localised-page li, .localised-page .button { overflow-wrap: anywhere; hyphens: auto; }
+.localised-page .button { white-space: normal; text-align: center; min-width: 0; height: auto; }
+.localised-page .guide-before-after__sample { flex-wrap: wrap; }
+@media (max-width: 600px) {
+  .localised-page .nav-wrap { flex-wrap: wrap; padding-block: .65rem; }
+  .localised-page .site-header .nav-wrap nav { width: 100%; flex-wrap: wrap; gap: .75rem; }
+  .localised-page .site-header nav a.nav-guides { display: inline-flex; }
+  .site-header nav.language-bar { justify-content: flex-start; }
+}

@@ -1,0 +1,32 @@
+{
+  "site_url": "https://uxillary.github.io/font-size-tweak",
+  "locales": {
+    "en": "English",
+    "de": "Deutsch"
+  },
+  "pages": {
+    "home": {
+      "en": "",
+      "de": "de/"
+    },
+    "explorer": {
+      "en": "guides/file-explorer-text-size/",
+      "de": "de/guides/explorer-schriftgroesse/"
+    }
+  },
+  "review": {
+    "de": {
+      "status": "AI-assisted translation; independent AI linguistic/technical review and targeted back-translation completed; no human native-speaker verification.",
+      "date": "2026-12-06",
+      "terminology_source": "Pro codex/i18n05-multilingual-0.2.0 at 48ea0ff: docs/i18n01-foundation-and-feature-architecture.md section 'Reusable terminology glossary', src/i18n/locales/de/{common,typography,recovery}.json",
+      "microsoft_source": "https://support.microsoft.com/de-de/windows/experience/change-the-size-of-text-in-windows",
+      "acceptance_standard": "For ordinary website content, AI-assisted translation with separate linguistic and technical review is accepted. Human native-speaker review is desirable but optional; no human verification is claimed. This does not change commercial or legal approval requirements.",
+      "owner_visual_acceptance": "Approved, 2026-12-06",
+      "publication_authorisation": "Owner explicitly authorised commit, push and established GitHub Pages publication, 2026-12-06"
+    }
+  },
+  "english_source_sha256": {
+    "home": "8467111b00d6b58e00a240cb3f06d97d953bb0c5b2a4622b2f7167689f3fd8a1",
+    "explorer": "ebd635cf71ce0c889e8a00d4ea62fac1fca5f514e0cae22b6dbbe7bd8a2e2650"
+  }
+}

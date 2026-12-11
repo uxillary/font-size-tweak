@@ -38,7 +38,7 @@ Generated from the exact HTML sources. Edit content/es or locales/es.json and re
 
 English source: https://uxillary.github.io/font-size-tweak/
 
-English content fingerprint: `8467111b00d6b58e00a240cb3f06d97d953bb0c5b2a4622b2f7167689f3fd8a1`
+English content fingerprint: `4b073a3ed1f36977f8a9f3411074235be24b0183885294fe6536db42c4c2df38`
 
 Gratis · Código abierto · Windows 10 y 11
 
@@ -94,7 +94,7 @@ Free sigue siendo gratis y de código abierto con licencia MIT. Free ofrece los 
 
 Pro añade preajustes con nombre, una vista previa ilustrativa de la interfaz y un historial persistente de los cambios aplicados. Seleccionar un preajuste y aplicarlo son acciones distintas. Pro no amplía la compatibilidad a más interfaces de Windows. Pro requiere activación y comprobaciones periódicas de la licencia por Internet.
 
-Pro: pago único de 7 GBP (£7) para un máximo de tres dispositivos, sin suscripción. La oferta de compra se limita actualmente a personas con residencia habitual en el Reino Unido. El sitio de Pro, el proceso de compra y la información de soporte están en inglés. Este sitio en español no cambia quién puede comprar Pro.
+Pro: pago único de 7 GBP (£7) para un máximo de tres dispositivos, sin suscripción. La compra está disponible internacionalmente donde esté permitida; consulte las restricciones en las condiciones de compra del sitio de Pro. El sitio de Pro, el proceso de compra y la información de soporte están en inglés. Este sitio en español no cambia quién puede comprar Pro.
 
 [Comparar Free y Pro (en inglés)](https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=homepage_compare) · [Soporte de Pro (en inglés)](https://font-size-tweak-pro.pages.dev/support/) : [support@fontsizetweak.pro](mailto:support@fontsizetweak.pro) .
 
@@ -174,7 +174,7 @@ Antes del primer cambio, la aplicación guarda los valores originales. La restau
 
 El ajuste elegido también se conserva con Free. Si cambia a menudo entre combinaciones con nombre, Pro ofrece preajustes guardados y un historial. Consulte [cómo guardar combinaciones de tamaños con Pro (en inglés)](https://font-size-tweak-pro.pages.dev/guides/save-restore-font-setups/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=article_explorer_presets) . Un preajuste seleccionado solo se aplica cuando confirma expresamente el cambio. Pro no permite modificar más componentes del Explorador.
 
-Pro cuesta 7 GBP (£7) en un pago único para un máximo de tres dispositivos. La oferta de compra se limita actualmente a personas con residencia habitual en el Reino Unido. El proceso de compra y la información de soporte están en inglés; soporte: [support@fontsizetweak.pro](mailto:support@fontsizetweak.pro) . Free sigue siendo gratis.
+Pro cuesta 7 GBP (£7) en un pago único para un máximo de tres dispositivos. La compra está disponible internacionalmente donde esté permitida; consulte las restricciones en las condiciones de compra del sitio de Pro. El proceso de compra y la información de soporte están en inglés; soporte: [support@fontsizetweak.pro](mailto:support@fontsizetweak.pro) . Free sigue siendo gratis.
 
 Free · Windows 10 y 11
 
@@ -218,7 +218,7 @@ Encontrará más pasos en [los cambios de tamaño de fuente de Windows no aparec
 
 - Owner visual acceptance: Pending for SEO08C.
 - Publication authorisation: Not authorised. No commit, push or deployment.
-- AI review: PASS, 2026-12-06. Separate linguistic pass checked full generated copy, metadata, navigation and accessibility labels against the Pro glossary and Microsoft terminology. Separate technical pass compared English/accepted German behaviour, recovery, English Free labels, five metrics, component limits, preset/apply separation, licence validation, price/device/UK-residency restrictions and referral/download links. Both passes were performed by the authoring AI, not a separate reviewer. Automated SEO/build/placeholder checks and browser checks passed. Human review not performed.
+- AI review: PASS, 2026-12-06. Separate linguistic pass checked full generated copy, metadata, navigation and accessibility labels against the Pro glossary and Microsoft terminology. Separate technical pass compared English/accepted German behaviour, recovery, English Free labels, five metrics, component limits, preset/apply separation, licence validation, price/device/UK-residency restrictions and referral/download links. Both passes were performed by the authoring AI, not a separate reviewer. Automated SEO/build/placeholder checks and browser checks passed. Human review not performed. 11 December 2026: owner-requested factual copy correction replaces the obsolete UK-only offer with qualified international availability and a reference to current Pro purchase terms. Same-author terminology/meaning check; pricing, device allowance, app behaviour and actual market/tax controls unchanged. No independent or human review claimed.
 - Human native-speaker review: not performed; desirable but optional for ordinary educational content. No human certification is claimed.
 
 
@@ -237,4 +237,4 @@ AI back-translations were checked against the English source and accepted German
 | Cambia el tamaño del texto, no el de las imágenes de los iconos. | The IconFont metric changes text size, not icon graphics; component support still varies. |
 | El ajuste elegido también se conserva con Free. | The selected adjustment also persists with Free; Pro is not needed to keep a setting. |
 | Seleccionar un preajuste y aplicarlo son acciones distintas. | Selecting a preset and applying it are separate actions; Pro adds no supported Windows surfaces. |
-| La oferta de compra se limita actualmente a personas con residencia habitual en el Reino Unido. | The purchase offer is currently restricted to people ordinarily resident in the United Kingdom. The adjacent price remains a one-time £7 GBP, up to three devices, no subscription. |
+| La compra está disponible internacionalmente donde esté permitida; consulte las restricciones en las condiciones de compra del sitio de Pro. | International purchasing is available where legally permitted; current restrictions are in the Pro purchase terms. The adjacent price remains £7 GBP one-time, up to three devices. |

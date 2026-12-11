@@ -42,7 +42,7 @@
     },
     setups: {
       title: 'Free for adjustment; Pro for saved workflows', target: 'Save and revisit a comfortable setup', setting: 'Optional Pro presets and History', location: 'Font Size Tweak Pro',
-      copy: 'Free already adjusts all five supported metrics and includes Original restore and session Undo. Consider Pro only if named local presets, an illustrative interface preview or persistent History would help you. Both editions have the same component limits. Pro is £7 GBP one-time for up to three devices, currently for UK customers; check the Pro site for availability.',
+      copy: 'Free already adjusts all five supported metrics and includes Original restore and session Undo. Consider Pro only if named local presets, an illustrative interface preview or persistent History would help you. Both editions have the same component limits. Pro is £7 GBP one-time for up to three devices, available internationally where permitted; check the Pro site for purchase terms.',
       links: [['https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=decision_tool_setups_compare', 'Compare Free and Pro'], ['https://font-size-tweak-pro.pages.dev/guides/save-restore-font-setups/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=decision_tool_setups_presets', 'How Pro saves and reuses setups'], ['https://github.com/uxillary/font-size-tweak/releases/latest', 'Free download']]
     },
     unsure: {

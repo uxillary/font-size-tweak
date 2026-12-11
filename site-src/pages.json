@@ -28,7 +28,8 @@
       "microsoft_source": "https://support.microsoft.com/de-de/windows/experience/change-the-size-of-text-in-windows",
       "acceptance_standard": "For ordinary website content, AI-assisted translation with separate linguistic and technical review is accepted. Human native-speaker review is desirable but optional; no human verification is claimed. This does not change commercial or legal approval requirements.",
       "owner_visual_acceptance": "Approved, 2026-12-06",
-      "publication_authorisation": "Owner explicitly authorised commit, push and established GitHub Pages publication, 2026-12-06"
+      "publication_authorisation": "Owner explicitly authorised commit, push and established GitHub Pages publication, 2026-12-06",
+      "review_record": " 11 December 2026: owner-requested factual copy correction replaces the obsolete UK-only offer with qualified international availability and a reference to current Pro purchase terms. Same-author terminology/meaning check; pricing, device allowance, app behaviour and actual market/tax controls unchanged. No independent or human review claimed."
     },
     "fr": {
       "status": "PASS — AI-assisted translation; separate AI linguistic and technical review passes and targeted back-translation completed, 2026-12-06. The reviewing AI is also the author; no independent or human native-speaker verification is claimed.",
@@ -38,7 +39,7 @@
       "acceptance_standard": "For ordinary website content, AI-assisted translation with separate linguistic and technical review is accepted. Human native-speaker review is desirable but optional; no human verification is claimed. This does not change commercial or legal approval requirements.",
       "owner_visual_acceptance": "Pending for SEO08C.",
       "publication_authorisation": "Not authorised. No commit, push or deployment.",
-      "review_record": "PASS, 2026-12-06. Separate linguistic pass checked full generated copy, metadata, navigation and accessibility labels against the Pro glossary and Microsoft terminology. Separate technical pass compared English/accepted German behaviour, recovery, English Free labels, five metrics, component limits, preset/apply separation, licence validation, price/device/UK-residency restrictions and referral/download links. Both passes were performed by the authoring AI, not a separate reviewer. Automated SEO/build/placeholder checks and browser checks passed. Human review not performed.",
+      "review_record": "PASS, 2026-12-06. Separate linguistic pass checked full generated copy, metadata, navigation and accessibility labels against the Pro glossary and Microsoft terminology. Separate technical pass compared English/accepted German behaviour, recovery, English Free labels, five metrics, component limits, preset/apply separation, licence validation, price/device/UK-residency restrictions and referral/download links. Both passes were performed by the authoring AI, not a separate reviewer. Automated SEO/build/placeholder checks and browser checks passed. Human review not performed. 11 December 2026: owner-requested factual copy correction replaces the obsolete UK-only offer with qualified international availability and a reference to current Pro purchase terms. Same-author terminology/meaning check; pricing, device allowance, app behaviour and actual market/tax controls unchanged. No independent or human review claimed.",
       "linguistic_findings": "Formal vous, natural wording, typographic apostrophes and nonbreaking punctuation/currency spacing checked. Clarified the sentence on purchase eligibility; review export retains nonbreaking spacing and includes body ARIA labels.",
       "back_translation": [
         {
@@ -62,8 +63,8 @@
           "meaning": "Selecting a preset and applying it are separate actions; Pro adds no supported Windows surfaces."
         },
         {
-          "passage": "L’offre d’achat est actuellement réservée aux personnes résidant habituellement au Royaume-Uni.",
-          "meaning": "The purchase offer is currently restricted to people ordinarily resident in the United Kingdom. The adjacent price remains a one-time £7 GBP, up to three devices, no subscription."
+          "passage": "L’achat est possible à l’international lorsque la réglementation le permet ; consultez les restrictions dans les conditions d’achat du site Pro.",
+          "meaning": "International purchasing is available where legally permitted; current restrictions are in the Pro purchase terms. The adjacent price remains £7 GBP one-time, up to three devices."
         }
       ]
     },
@@ -75,7 +76,7 @@
       "acceptance_standard": "For ordinary website content, AI-assisted translation with separate linguistic and technical review is accepted. Human native-speaker review is desirable but optional; no human verification is claimed. This does not change commercial or legal approval requirements.",
       "owner_visual_acceptance": "Pending for SEO08C.",
       "publication_authorisation": "Not authorised. No commit, push or deployment.",
-      "review_record": "PASS, 2026-12-06. Separate linguistic pass checked full generated copy, metadata, navigation and accessibility labels against the Pro glossary and Microsoft terminology. Separate technical pass compared English/accepted German behaviour, recovery, English Free labels, five metrics, component limits, preset/apply separation, licence validation, price/device/UK-residency restrictions and referral/download links. Both passes were performed by the authoring AI, not a separate reviewer. Automated SEO/build/placeholder checks and browser checks passed. Human review not performed.",
+      "review_record": "PASS, 2026-12-06. Separate linguistic pass checked full generated copy, metadata, navigation and accessibility labels against the Pro glossary and Microsoft terminology. Separate technical pass compared English/accepted German behaviour, recovery, English Free labels, five metrics, component limits, preset/apply separation, licence validation, price/device/UK-residency restrictions and referral/download links. Both passes were performed by the authoring AI, not a separate reviewer. Automated SEO/build/placeholder checks and browser checks passed. Human review not performed. 11 December 2026: owner-requested factual copy correction replaces the obsolete UK-only offer with qualified international availability and a reference to current Pro purchase terms. Same-author terminology/meaning check; pricing, device allowance, app behaviour and actual market/tax controls unchanged. No independent or human review claimed.",
       "linguistic_findings": "Formal usted, natural agreement and consistent preajuste/historial/tamaños originales checked. Replaced ambiguous wording about expanding requirements with the explicit statement that a Spanish website does not change who can buy Pro.",
       "back_translation": [
         {
@@ -99,14 +100,14 @@
           "meaning": "Selecting a preset and applying it are separate actions; Pro adds no supported Windows surfaces."
         },
         {
-          "passage": "La oferta de compra se limita actualmente a personas con residencia habitual en el Reino Unido.",
-          "meaning": "The purchase offer is currently restricted to people ordinarily resident in the United Kingdom. The adjacent price remains a one-time £7 GBP, up to three devices, no subscription."
+          "passage": "La compra está disponible internacionalmente donde esté permitida; consulte las restricciones en las condiciones de compra del sitio de Pro.",
+          "meaning": "International purchasing is available where legally permitted; current restrictions are in the Pro purchase terms. The adjacent price remains £7 GBP one-time, up to three devices."
         }
       ]
     }
   },
   "english_source_sha256": {
-    "home": "8467111b00d6b58e00a240cb3f06d97d953bb0c5b2a4622b2f7167689f3fd8a1",
+    "home": "4b073a3ed1f36977f8a9f3411074235be24b0183885294fe6536db42c4c2df38",
     "explorer": "ebd635cf71ce0c889e8a00d4ea62fac1fca5f514e0cae22b6dbbe7bd8a2e2650"
   }
 }

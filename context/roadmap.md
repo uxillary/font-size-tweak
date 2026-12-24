@@ -1,6 +1,6 @@
 # Font Size Tweak — Development Roadmap
 
-> Current baseline: **v1.1.0 is released**. Its backup, restore, undo, exact-size, current/proposed-value, status and compact-UI work is complete. The next planned feature group is v1.2; roadmap items are proposals, not current capabilities.
+> Current baseline: **v1.1.1** adds an optional Pro comparison link and refreshed icon. The v1.1.0 backup, restore, undo, exact-size, current/proposed-value, status and compact-UI work is complete. The next planned feature group is v1.2. Roadmap items are proposals.
 
 ## Project direction
 

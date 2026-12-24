@@ -8,14 +8,14 @@ The project should remain free, accessible, portable, understandable and focused
 
 ## Current release
 
-Version **1.1.0** is the current documented release. It provides:
+Version **1.1.1** is the current documented release. It provides:
 
 - a shared Quick Adjustment for all supported metrics;
 - individual 8–16 pt controls with current/proposed values and sample previews;
 - persistent capture and restore of the user's original raw settings;
 - one-level, session-only undo;
 - validation, operation status and partial-failure reporting; and
-- a compact dark interface.
+- a compact dark interface with an optional link to the Free and Pro comparison.
 
 The current application screenshot is [`docs/assets/screenshot1.png`](../docs/assets/screenshot1.png). Documentation should link that file rather than the older `assets/screenshot.png` or `docs/v1screenshot.png` images.
 

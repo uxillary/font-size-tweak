@@ -12,14 +12,16 @@ Font Size Tweak is a free, open-source utility for adjusting five classic Window
 ## Download and use
 
 1. **[Download the latest release](https://github.com/uxillary/font-size-tweak/releases/latest)**.
-2. Extract the downloaded archive.
+2. If you chose the ZIP, extract it first. The standalone EXE runs directly.
 3. Run `FontSizeTweak.exe`.
 4. Choose a size from 8–16 pt and apply it to every supported metric, or select one metric under **Individual Adjustment**.
 5. Sign out of Windows and back in if a compatible interface does not refresh immediately.
 
+Switch between desk and laptop setups? [Compare Free and Pro](https://fontsizetweak.pro/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=github_readme_download) to see how to save each combination of sizes and reuse it later.
+
 The executable is portable and requires neither installation nor administrator rights. The app does, however, keep its safety backup in your Windows profile; see [Backup, restore and undo](#backup-restore-and-undo).
 
-## Current release: v1.1.0
+## Current release: v1.1.1
 
 The current interface includes:
 
@@ -30,6 +32,7 @@ The current interface includes:
 - The selected metric's current registry-derived size and proposed size.
 - Persistent status, validation and partial-error feedback.
 - Persistent original-settings backup, selected/all restore actions and one-level undo.
+- An optional **Explore Pro presets** link that opens the edition comparison in your browser. The link identifies the Free app as the referral source and includes no font settings.
 
 See the [changelog](CHANGELOG.md) for release history.
 
@@ -73,7 +76,7 @@ Font Size Tweak supports Windows 10 and Windows 11 desktop releases. It intentio
 
 ## Optional: Font Size Tweak Pro
 
-Free remains an independent, MIT-licensed utility. If you want to keep named setups and revisit changes, [explore the separate Pro edition](https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=github_readme_compare). Pro is £7 GBP one-time for up to three devices, currently for UK customers; check its website for purchase availability.
+Free remains an independent, MIT-licensed utility. [Font Size Tweak Pro](https://fontsizetweak.pro/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=github_readme_compare) costs **£7 GBP once for up to three devices**. No subscription. International purchasing is available where permitted. See the [purchase terms](https://fontsizetweak.pro/terms/) for availability.
 
 | Capability | Free | Pro |
 | --- | --- | --- |

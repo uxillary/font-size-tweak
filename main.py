@@ -5,6 +5,7 @@ import struct
 import sys
 import tkinter as tk
 from tkinter import messagebox
+import webbrowser
 import winreg
 
 import ttkbootstrap as ttk
@@ -30,6 +31,10 @@ APPDATA_DIR = os.environ.get(
     "APPDATA", os.path.join(os.path.expanduser("~"), "AppData", "Roaming")
 )
 BACKUP_PATH = os.path.join(APPDATA_DIR, "FontSizeTweak", "original-settings.json")
+PRO_COMPARISON_URL = (
+    "https://fontsizetweak.pro/free/?utm_source=font_size_tweak_free"
+    "&utm_medium=referral&utm_campaign=free_to_pro&utm_content=desktop_presets"
+)
 
 original_values = None
 original_backup_error = None
@@ -493,6 +498,20 @@ def undo_last_change():
     run_operation(undo)
 
 
+def compare_pro():
+    """Open the comparison only on request, without sending any settings."""
+    try:
+        if webbrowser.open_new_tab(PRO_COMPARISON_URL):
+            return
+    except (OSError, webbrowser.Error):
+        pass
+    messagebox.showinfo(
+        "Compare Free and Pro",
+        "Could not open your browser. Visit https://fontsizetweak.pro/free/",
+        parent=app,
+    )
+
+
 # Compact dark interface.
 if app_brand_logo:
     ttk.Label(app, image=app_brand_logo).pack(pady=(9, 2))
@@ -539,14 +558,19 @@ apply_all_button.grid(row=2, column=0, columnspan=4)
 individual_frame = ttk.LabelFrame(content, text="INDIVIDUAL ADJUSTMENT", padding=(12, 9))
 individual_frame.grid(row=1, column=0, sticky="ew", pady=(0, 8))
 individual_frame.columnconfigure(1, weight=1)
-ttk.Label(individual_frame, text="Font type:", bootstyle="light").grid(
-    row=0, column=0, sticky="w", padx=(0, 10)
-)
+font_row = ttk.Frame(individual_frame)
+font_row.grid(row=0, column=0, columnspan=4, sticky="ew")
+ttk.Label(font_row, text="Font type:", bootstyle="light").pack(side="left", padx=(0, 10))
 font_menu = ttk.OptionMenu(
-    individual_frame, selected_font, selected_font.get(), *FONT_KEY_MAP.keys(),
+    font_row, selected_font, selected_font.get(), *FONT_KEY_MAP.keys(),
     bootstyle="secondary",
 )
-font_menu.grid(row=0, column=1, columnspan=3, sticky="w")
+font_menu.pack(side="left")
+pro_link = ttk.Button(
+    font_row, text="Explore Pro presets ↗", command=compare_pro,
+    bootstyle="info-link", cursor="hand2",
+)
+pro_link.pack(side="right")
 description_label = ttk.Label(individual_frame, text="", bootstyle="light")
 description_label.grid(row=1, column=0, columnspan=4, sticky="w", pady=(4, 7))
 

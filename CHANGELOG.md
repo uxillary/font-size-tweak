@@ -2,6 +2,12 @@
 
 Notable changes to Font Size Tweak are documented here.
 
+## v1.1.1
+
+- Added an optional **Explore Pro presets** link beside the font selector. It opens the Free and Pro comparison in your browser only when clicked. No font settings are sent.
+- Updated the Windows app icon and documented the standalone EXE and portable ZIP downloads.
+- All five font controls, original-settings backup, restore and session undo work as before.
+
 ## v1.1.0
 
 - Added a persistent backup of the user's original supported font settings.

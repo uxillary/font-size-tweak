@@ -38,7 +38,7 @@ Generated from the exact HTML sources. Edit content/fr or locales/fr.json and re
 
 English source: https://uxillary.github.io/font-size-tweak/
 
-English content fingerprint: `4b073a3ed1f36977f8a9f3411074235be24b0183885294fe6536db42c4c2df38`
+English content fingerprint: `dfc45be1f5082e1153b632378b6bc733d43e6cd92a6c34f11d936c996e723214`
 
 Gratuit · Open source · Windows 10 et 11
 
@@ -49,6 +49,8 @@ Les noms de fichiers, les menus ou les titres de fenêtres sont trop petits ? 
 [Télécharger Font Size Tweak gratuitement](https://github.com/uxillary/font-size-tweak/releases/latest) [Agrandir le texte de l’Explorateur](/font-size-tweak/fr/guides/agrandir-texte-explorateur/)
 
 Portable, sans installation ni droits d’administrateur. L’interface de l’application Free est en anglais. Ce site en français ne change pas la langue de l’application.
+
+Vous souhaitez enregistrer plusieurs préréglages de taille ? [Comparer Free et Pro](https://fontsizetweak.pro/fr/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=hero_compare_fr#purchase)
 
 ### Quelles tailles de police peut-on régler ?
 
@@ -94,9 +96,9 @@ Free reste gratuit et open source sous licence MIT. Free propose les mêmes cinq
 
 Pro ajoute des préréglages nommés, un aperçu illustratif de l’interface et un historique persistant des modifications appliquées. Choisir un préréglage et l’appliquer sont deux actions distinctes. Pro ne rend pas davantage d’interfaces Windows compatibles. Pro nécessite une activation et des vérifications périodiques de la licence en ligne.
 
-Pro : un paiement unique de 7 GBP (£7), pour trois appareils au maximum, sans abonnement. L’achat est possible à l’international lorsque la réglementation le permet ; consultez les restrictions dans les conditions d’achat du site Pro. Le site Pro, le parcours d’achat et les informations d’assistance sont en anglais. Ce site en français ne modifie pas les critères d’éligibilité à l’achat.
+Pro : un paiement unique de 7 GBP (£7), pour trois appareils au maximum, sans abonnement. L’achat est possible à l’international lorsque la réglementation le permet ; consultez les restrictions dans les conditions d’achat du site Pro. Le parcours d’achat et les informations d’assistance sont en anglais. Ce site en français ne modifie pas les critères d’éligibilité à l’achat.
 
-[Comparer Free et Pro (en anglais)](https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=homepage_compare) · [Assistance Pro (en anglais)](https://font-size-tweak-pro.pages.dev/support/)  : [support@fontsizetweak.pro](mailto:support@fontsizetweak.pro) .
+[Comparer Free et Pro](https://fontsizetweak.pro/fr/?utm_source=font_size_tweak_free&utm_medium=referral&utm_campaign=free_to_pro&utm_content=homepage_compare_fr#purchase) · [Assistance Pro (en anglais)](https://fontsizetweak.pro/support/)  : [support@fontsizetweak.pro](mailto:support@fontsizetweak.pro) .
 
 ### Pour aller plus loin
 

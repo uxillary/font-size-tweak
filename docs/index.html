@@ -84,7 +84,13 @@
           <div class="product-mark"><img src="logo.png" width="54" height="54" alt="Font Size Tweak icon"><span>Font Size Tweak</span></div>
           <h1>Make Windows text easier to read <span>— without scaling everything.</span></h1>
           <p class="lede">A focused, portable utility for adjusting supported Windows UI fonts—including File Explorer labels, menus and title bars—while leaving display scaling alone.</p>
-          <div class="actions"><a class="button primary js-latest-download" href="https://github.com/uxillary/font-size-tweak/releases/latest"><i class="fa-solid fa-download" aria-hidden="true"></i> Download latest</a><a class="button secondary" href="https://github.com/uxillary/font-size-tweak"><i class="fa-brands fa-github" aria-hidden="true"></i> View on GitHub</a></div>
+          <div class="actions">
+            <a class="button primary js-latest-download" href="https://github.com/uxillary/font-size-tweak/releases/latest"><i class="fa-solid fa-download" aria-hidden="true"></i> Download Free</a>
+            <a class="button secondary" href="#pro"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Preview Pro presets</a>
+          </div>
+          <div role="status">
+            <p class="download-tip" hidden>For larger file names, choose <strong>Icons</strong> in Free. Want to switch between saved sizes? <a href="https://fontsizetweak.pro/free/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=after_download_compare">Compare Free and Pro</a>.</p>
+          </div>
           <ul class="trust" aria-label="Project details"><li><i class="fa-brands fa-windows" aria-hidden="true"></i>Windows 10 / 11</li><li><i class="fa-solid fa-box-open" aria-hidden="true"></i>Portable</li><li><i class="fa-solid fa-code-branch" aria-hidden="true"></i>Open source</li><li><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>MIT</li><li><i class="fa-solid fa-user-shield" aria-hidden="true"></i>No admin required</li></ul>
         </div>
         <figure class="app-shot"><div class="window-bar"><i></i><i></i><i></i><span>Font Size Tweak</span></div><img src="assets/screenshot1.png" width="557" height="911" alt="Font Size Tweak Windows font-size settings interface"></figure>
@@ -119,21 +125,42 @@
       <div class="container"><p class="eyebrow">Downloads</p><h2>Versions</h2><p class="section-intro">Download the newest portable release, or choose an earlier version. Release information updates from GitHub when available.</p>
         <div class="versions-grid">
           <article class="release latest"><div><span class="label"><i class="fa-solid fa-sparkles" aria-hidden="true"></i> Latest</span><h3 id="release-title">Latest release</h3><p id="release-meta"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Available from GitHub Releases</p></div><div class="release-actions"><a id="release-download" class="button primary" href="https://github.com/uxillary/font-size-tweak/releases/latest"> <i class="fa-solid fa-download" aria-hidden="true"></i> Download</a><a id="release-notes" href="https://github.com/uxillary/font-size-tweak/releases/latest">Release notes <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></div></article>
+          <p class="edition-link">Switch between different font sizes? <a href="https://fontsizetweak.pro/free/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=download_section_compare">Compare Free and Pro</a></p>
           <div class="previous"><h3>Previous versions</h3><div id="previous-releases"><article class="release"><div><h4>v1.0.0</h4><p>Legacy release</p></div><a href="https://github.com/uxillary/font-size-tweak/releases/tag/v1.0.0">Release &amp; download ↗</a></article></div></div>
         </div>
-        <p>Want to keep named setups or revisit recorded changes? <a href="https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=download_section_compare">Compare the optional Pro workflow</a>. The Free download above remains free and requires no purchase.</p>
       </div>
     </section>
 
     <section class="section" aria-labelledby="pro-title">
-      <div class="container pro-panel">
-        <div><p class="eyebrow"><span class="pro-badge">PRO</span> An optional next step</p><h2 id="pro-title">Keep a setup that works for you</h2>
-          <p>Free already adjusts the five supported text areas, previews sample text, restores captured originals and undoes the latest operation in the current session. Stay with Free if that covers your needs.</p>
-          <p>Font Size Tweak Pro adds named, on-device presets, an illustrative Current/Selected interface preview and persistent History for revisiting recorded sizes after restarting.</p>
-          <p><strong>£7 GBP one-time · Up to three devices · No subscription.</strong><br>International purchasing where available. See the Pro site for purchase terms.</p>
-          <div class="actions"><a class="button secondary" href="https://font-size-tweak-pro.pages.dev/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=homepage_pro">Explore Pro</a> <a href="https://font-size-tweak-pro.pages.dev/free/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=homepage_compare">Compare Free and Pro</a></div>
+      <div class="container pro-panel" id="pro" tabindex="-1">
+        <div class="pro-heading">
+          <p class="eyebrow">Font Size Tweak Pro</p>
+          <h2 id="pro-title">Switch between saved font sizes</h2>
         </div>
-        <div class="pro-workflows"><h3>From a trial size to a familiar setup</h3><ol><li><strong>Save your balance.</strong> Name a selected five-size combination and reuse it manually.</li><li><strong>Review before Apply.</strong> Compare Current and Selected in an illustration; actual apps can differ.</li><li><strong>Choose a way back.</strong> Restore a recorded History state, your captured Original or the latest session operation.</li></ol><p><a href="https://font-size-tweak-pro.pages.dev/guides/undo-history-original/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=homepage_recovery">Understand Pro’s Undo, History and Original restore</a></p><p>Both editions use the same classic metrics. Pro does not make unsupported Windows interfaces respond.</p></div>
+        <fieldset class="preset-demo">
+          <legend>Try a saved preset</legend>
+          <label><input type="radio" name="preset" value="desk" checked> Desk</label>
+          <label><input type="radio" name="preset" value="laptop"> Laptop</label>
+          <div class="preset-window" aria-hidden="true">
+            <div class="preset-title">Documents <span>−　□　×</span></div>
+            <div class="preset-menu">File　 Edit　 View</div>
+            <div class="preset-file">Project notes</div>
+            <div class="preset-file">Travel plans</div>
+            <div class="preset-file">Receipts</div>
+          </div>
+          <p aria-live="polite"><span class="desk-sizes">Labels 11 pt · Menus 10 pt</span><span class="laptop-sizes">Labels 16 pt · Menus 13 pt</span></p>
+          <small>Illustration only. Your Windows settings stay unchanged.</small>
+        </fieldset>
+        <div class="pro-copy">
+          <p>Free lets you adjust all five text areas. With Pro, save different combinations on this device, preview a preset and apply it when you switch screens.</p>
+          <p>Want an earlier setup back? <a href="https://fontsizetweak.pro/guides/undo-history-original/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=homepage_recovery">Pro’s History</a> keeps recorded changes even after you restart.</p>
+          <p><strong>£7 GBP once · Up to three devices · No subscription</strong></p>
+          <div class="actions">
+            <a class="button pro-button" href="https://fontsizetweak.pro/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=homepage_pro#purchase">Get Pro for £7 <span aria-hidden="true">↗</span></a>
+            <a href="https://fontsizetweak.pro/free/?utm_source=font_size_tweak_free&amp;utm_medium=referral&amp;utm_campaign=free_to_pro&amp;utm_content=homepage_compare">Compare Free and Pro</a>
+          </div>
+          <small>Available internationally where permitted. Both editions support the same Windows text areas.</small>
+        </div>
       </div>
     </section>
 

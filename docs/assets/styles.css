@@ -183,16 +183,87 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; transform: none !important; }
 }
 
-/* Optional Pro introduction: retain the Free palette and download priority. */
-.pro-panel { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); padding: clamp(1.25rem, 4vw, 3rem); border: 1px solid #506caa; border-radius: var(--radius); background: linear-gradient(125deg, var(--surface), #141e32); }
-.pro-panel p, .pro-workflows li { color: var(--muted); }
-.pro-panel strong { color: var(--text); }
-.pro-badge { display: inline-block; margin-right: .4rem; padding: .15rem .5rem; border: 1px solid #7da3ff; border-radius: 5px; color: #c8d9ff; }
-.pro-workflows { min-width: 0; border-left: 1px solid #506caa; padding-left: clamp(1rem, 3vw, 2rem); }
-.pro-workflows ol { padding-left: 1.3rem; }
-.pro-workflows li { padding-left: .3rem; margin-bottom: 1rem; }
-.pro-panel .actions { margin-bottom: 0; }
+/* Free download and optional Pro preview */
+.edition-link, .download-tip { font-size: .94rem; color: var(--muted); margin: 1rem 0 0; }
+.download-tip { padding-left: 1rem; border-left: 3px solid var(--accent); }
+.download-tip strong { color: var(--text); }
+#versions { padding-bottom: 0; }
+.pro-panel {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 0 clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(1.25rem, 4vw, 3rem);
+  border: 1px solid #455b8b;
+  border-radius: var(--radius);
+  background: radial-gradient(ellipse at 95% 40%, #263560, transparent 65%), #111924;
+}
+.pro-heading .eyebrow, .pro-panel a:not(.button) { color: #b4cdff; }
+.pro-copy p { color: #c2cedb; }
+.pro-copy strong { color: var(--text); }
+.pro-copy .actions { margin: 1rem 0; gap: 1.2rem; }
+.pro-button { background: #abcaff; color: #0c1934; border-color: transparent; }
+.pro-button:hover { background: #cee0ff; color: #0c1934; }
+.pro-panel small { display: block; color: #b0bfd2; line-height: 1.5; }
+.preset-demo {
+  grid-area: 1 / 2 / 3 / 3;
+  align-self: center;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  text-align: center;
+}
+.preset-demo legend { margin: 0 auto .7rem; font-weight: 600; }
+.preset-demo label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 44px;
+  width: 46%;
+  max-width: 9rem;
+  border: 1px solid #62779f;
+  border-radius: 9px;
+  background: #142039;
+  cursor: pointer;
+}
+.preset-demo label:has(:checked) { background: #294677; border-color: #a4c3ff; }
+.preset-demo input { accent-color: #aeceff; margin: 0; }
+.preset-demo label:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+.preset-window {
+  margin: 1.25rem 0 .8rem;
+  text-align: left;
+  border-radius: 11px;
+  background: #f7faff;
+  color: #182234;
+  overflow: hidden;
+  box-shadow: 0 15px 35px #030a1f55;
+  padding-bottom: .75rem;
+  font: 11pt/1.25 "Segoe UI", sans-serif;
+}
+.preset-title { display: flex; justify-content: space-between; align-items: center; padding: .65rem 1rem; background: #d8e6fa; font-weight: 600; }
+.preset-title span { font: 14px "Segoe UI", sans-serif; }
+.preset-menu { padding: .4rem 1rem; border-bottom: 1px solid #cfd8e7; margin-bottom: .5rem; font-size: 10pt; }
+.preset-file { display: flex; align-items: center; gap: .7rem; min-height: 2.25rem; padding-inline: 1rem; }
+.preset-file::before {
+  content: "";
+  width: 22px;
+  height: 17px;
+  border-radius: 3px;
+  background: linear-gradient(#dc8b12 32%, #ffda70 32%, #ffc345);
+  clip-path: polygon(0 0, 42% 0, 54% 18%, 100% 18%, 100% 100%, 0 100%);
+}
+.preset-demo p { margin-bottom: .3rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.laptop-sizes, .preset-demo:has([value=laptop]:checked) .desk-sizes { display: none; }
+.preset-demo:has([value=laptop]:checked) .laptop-sizes { display: inline; }
+.preset-demo:has([value=laptop]:checked) .preset-window { font-size: 16pt; }
+.preset-demo:has([value=laptop]:checked) .preset-menu { font-size: 13pt; }
 @media (max-width: 850px) {
-  .pro-panel { grid-template-columns: 1fr; }
-  .pro-workflows { border-left: 0; border-top: 1px solid #506caa; padding: 1.5rem 0 0; }
+  .pro-panel { grid-template-columns: minmax(0, 1fr); }
+  .preset-demo { grid-area: auto; width: min(100%, 27rem); margin: .5rem auto 1.25rem; }
+}
+@media (max-width: 560px) {
+  .pro-copy .actions { text-align: center; gap: .75rem; }
+  .site-header .nav-wrap { flex-wrap: wrap; padding-block: .45rem; }
+  .pro-panel { scroll-margin-top: 2rem; }
 }

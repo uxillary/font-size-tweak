@@ -30,6 +30,12 @@
       const asset = latest.assets.find(item => /\.exe$/i.test(item.name)) || latest.assets[0];
       const downloadUrl = asset ? asset.browser_download_url : latest.html_url;
       document.querySelectorAll('.js-latest-download').forEach(link => { link.href = downloadUrl; });
+      const tip = document.querySelector('.download-tip');
+      if (asset && tip) {
+        document.querySelector('.hero .js-latest-download')?.addEventListener('click', () => {
+          tip.hidden = false;
+        }, { once: true });
+      }
       const download = document.getElementById('release-download');
       const notes = document.getElementById('release-notes');
       const versionStatLink = document.getElementById('version-stat-link');
